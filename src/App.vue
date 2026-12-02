@@ -1,16 +1,16 @@
 <template>
   <div id="app">
-    <FormLabelWidth />
+    <QueryFormTest />
   </div>
 </template>
 
 <script>
-import FormLabelWidth from '@/views/FormLabelWidth.vue';
+import QueryFormTest from '@/views/QueryFormTest/index.vue';
 
 export default {
   name: 'App',
   components: {
-    FormLabelWidth
+    QueryFormTest
   }
 };
 </script>
